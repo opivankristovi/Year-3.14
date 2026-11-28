@@ -1,0 +1,6 @@
+# Generated song files are checked byte-for-byte (songs:check): keep LF on every OS.
+songs/**/*.md text eol=lf
+songs/**/*.json text eol=lf
+songs/*.md text eol=lf
+songs/*.json text eol=lf
+*.mid binary
