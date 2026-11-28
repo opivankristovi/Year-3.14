@@ -4,6 +4,17 @@ Every note on the clock.
 
 Year-3.14 is a free falling-notes piano trainer with rhythm-game scoring. Plug in a MIDI keyboard, pick a song, and play the notes as they land: Perfect, Great, Good, Miss, with combos and grades. It runs as a Windows app and in the browser. No account to play, no ads, nothing locked.
 
+## Screenshots
+
+![Playing Für Elise: falling notes, a Perfect hit and the live score](docs/screenshots/play.png)
+
+| | |
+| --- | --- |
+| ![Main menu](docs/screenshots/menu.png) | ![Song list with the detail panel](docs/screenshots/song-list.png) |
+| Main menu | Song list: search, sort, difficulty and best grade |
+| ![Results: grade, judgments, XP and achievements](docs/screenshots/results.png) | ![Free song packs](docs/screenshots/song-packs.png) |
+| Results: grade, judgments, XP and achievements | Free song packs, downloaded from this repo's releases |
+
 ## Download
 
 Get the Windows installer from the [Releases page](https://github.com/opivankristovi/Year-3.14/releases/latest).
