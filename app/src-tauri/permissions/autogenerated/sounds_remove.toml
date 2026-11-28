@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-sounds-remove"
+description = "Enables the sounds_remove command without any pre-configured scope."
+commands.allow = ["sounds_remove"]
+
+[[permission]]
+identifier = "deny-sounds-remove"
+description = "Denies the sounds_remove command without any pre-configured scope."
+commands.deny = ["sounds_remove"]

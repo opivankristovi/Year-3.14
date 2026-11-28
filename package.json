@@ -1,0 +1,29 @@
+{
+  "name": "year-3.14-dev",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "version": "0.0.0",
+  "type": "module",
+  "description": "Repo-level scripts and dev dependencies for the Year-3.14 server side (supabase/).",
+  "scripts": {
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "typecheck": "tsc --noEmit -p supabase/tsconfig.json",
+    "sync:shared": "tsx supabase/scripts/sync-shared.ts",
+    "gen:catalogue": "tsx supabase/scripts/gen-catalogue.ts",
+    "seed": "tsx supabase/scripts/seed.ts",
+    "seed:catalogue": "tsx supabase/scripts/seed.ts --catalogue-only"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@electric-sql/pglite": "^0.6.0",
+    "@playwright/test": "^1.65.1",
+    "@supabase/supabase-js": "^2.119.2",
+    "@types/node": "^26.6.7",
+    "supabase": "^3.4.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.1",
+    "zod": "^4.6.7"
+  }
+}

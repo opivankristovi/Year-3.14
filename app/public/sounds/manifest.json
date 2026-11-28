@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "$comment": "Which sound sets exist, what ships with the app and what is downloaded on first use. The sha256 and bytes of every downloaded file are checked before it is used (browser: in JavaScript; desktop: in Rust, which embeds this file at build time). Values must equal app/scripts/sounds.sources.json (a unit test checks it). A file's address is `<sounds base>/<path>`: VITE_SOUNDS_URL in production, /sounds on the dev server.",
+  "sets": [
+    {
+      "id": "salamander",
+      "name": "Salamander Grand Piano + GM Voices",
+      "bundled": true,
+      "licence": "CC-BY-3.0"
+    },
+    {
+      "id": "gm",
+      "name": "General MIDI (FluidR3)",
+      "bundled": false,
+      "licence": "MIT",
+      "bytes": 148398306,
+      "files": [
+        {
+          "name": "FluidR3_GM.sf2",
+          "path": "gm/FluidR3_GM.sf2",
+          "bytes": 148398306,
+          "sha256": "74594e8f4250680adf590507a306655a299935343583256f3b722c48a1bc1cb0"
+        }
+      ]
+    }
+  ]
+}

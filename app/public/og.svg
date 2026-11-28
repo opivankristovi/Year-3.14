@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#0f0d14"/>
+  <!-- Geometric piano-highway accent lanes -->
+  <rect x="96" y="96" width="144" height="438" rx="16" fill="#181520" stroke="#312b40" stroke-width="2"/>
+  <rect x="128" y="140" width="32" height="160" rx="10" fill="#b794f4"/>
+  <rect x="176" y="190" width="32" height="140" rx="10" fill="#ff9e5e"/>
+  <rect x="116" y="128" width="104" height="16" rx="8" fill="#f7a83b"/>
+  <rect x="120" y="380" width="26" height="120" rx="4" fill="#f3f1f8"/>
+  <rect x="155" y="380" width="26" height="120" rx="4" fill="#312b40"/>
+  <rect x="190" y="380" width="26" height="120" rx="4" fill="#f3f1f8"/>
+
+  <!-- Wordmark & positioning -->
+  <text x="296" y="255" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="88" font-weight="800" fill="#f3f1f8">Year-3.14</text>
+  <rect x="296" y="282" width="120" height="6" rx="3" fill="#f7a83b"/>
+  <text x="296" y="346" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="500" fill="#b0a8c4">Every note on the clock. Every run on the board.</text>
+  <text x="296" y="422" font-family="Inter, system-ui, -apple-system, Segoe UI, sans-serif" font-size="24" font-weight="600" fill="#f7a83b">MIDI Keyboard · Hit Judgments · Combos · Global Leaderboards</text>
+</svg>

@@ -1,0 +1,71 @@
+{
+  "$comment": "Pinned sources for `npm run sounds:fetch`. The audio itself is never committed; it is downloaded, checked against these SHA-256 values, converted and written to app/public/sounds/ (gitignored). Nothing downloaded is ever executed. Licence texts: app/public/sounds/LICENSES.md.",
+  "version": 1,
+  "sources": {
+    "salamander": {
+      "name": "Salamander Grand Piano V3 (SF2, FreePats build 2020-06-02)",
+      "author": "Alexander Holm (SF2 assembled by roberto@zenvoid.org for FreePats)",
+      "licence": "CC-BY-3.0",
+      "page": "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html",
+      "url": "https://freepats.zenvoid.org/Piano/SalamanderGrandPiano/SalamanderGrandPiano-SF2-V3+20200602.tar.xz",
+      "file": "SalamanderGrandPiano-SF2-V3+20200602.tar.xz",
+      "kind": "xz",
+      "bytes": 310397984,
+      "sha256": "15edb061d7ba60d58332f72dba8f8ce40988048cc703f935e6320f37d650e213",
+      "members": {
+        "SalamanderGrandPiano-SF2-V3+20200602/SalamanderGrandPiano-V3+20200602.sf2": {
+          "bytes": 1266462334,
+          "sha256": "712d0e681efbe5203a8014e9b3e84168f1908c82f2f6fb13bd2c77d6d72c70b7",
+          "magic": "RIFF....sfbk"
+        },
+        "SalamanderGrandPiano-SF2-V3+20200602/readme.txt": {
+          "bytes": 2802,
+          "sha256": "ed3a0ccd16573a8e72966bdfb14bf4b3e18fab94bb9e36da1aa6409522d359f8"
+        }
+      }
+    },
+    "fluidr3": {
+      "name": "FluidR3 GM SoundFont (Debian source tarball fluid-soundfont 3.1)",
+      "author": "Frank Wen",
+      "licence": "MIT",
+      "page": "https://packages.debian.org/source/stable/fluid-soundfont",
+      "url": "https://deb.debian.org/debian/pool/main/f/fluid-soundfont/fluid-soundfont_3.1.orig.tar.gz",
+      "file": "fluid-soundfont_3.1.orig.tar.gz",
+      "kind": "gz",
+      "bytes": 134835922,
+      "sha256": "2621acaa1c78e4abdb24bdd163230cc577e61276936d6aa6e3180582142f0343",
+      "sha256Source": "Same value as the Checksums-Sha256 line of Debian's signed fluid-soundfont_3.1-6.dsc",
+      "members": {
+        "fluid-soundfont-3.1/FluidR3_GM.sf2": {
+          "bytes": 148398306,
+          "sha256": "74594e8f4250680adf590507a306655a299935343583256f3b722c48a1bc1cb0",
+          "magic": "RIFF....sfbk"
+        },
+        "fluid-soundfont-3.1/COPYING": { "bytes": 1086 },
+        "fluid-soundfont-3.1/README": { "bytes": 1042 }
+      }
+    }
+  },
+  "piano": {
+    "$comment": "Which Salamander zones become the shipped subset. 16 pitches (every other source position, so a note is never shifted more than 3 semitones) x 4 velocity layers, stereo, trimmed per register and encoded as Ogg Vorbis at quality 6, about 190 kbps (decodes in WebView2/Chromium and Firefox).",
+    "rootKeys": [21, 27, 33, 39, 45, 51, 57, 63, 69, 75, 81, 87, 93, 99, 105, 108],
+    "layers": [
+      { "source": 4, "maxVelocity": 40 },
+      { "source": 8, "maxVelocity": 70 },
+      { "source": 11, "maxVelocity": 100 },
+      { "source": 14, "maxVelocity": 127 }
+    ],
+    "trimSeconds": [
+      { "upToKey": 39, "seconds": 7 },
+      { "upToKey": 57, "seconds": 6 },
+      { "upToKey": 75, "seconds": 4.5 },
+      { "upToKey": 93, "seconds": 3 },
+      { "upToKey": 127, "seconds": 2 }
+    ],
+    "fadeSeconds": 1.0,
+    "leadSamples": 96,
+    "onsetThreshold": 0.002,
+    "peak": 0.9,
+    "vorbisQuality": 6
+  }
+}

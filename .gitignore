@@ -1,0 +1,23 @@
+node_modules
+dist
+*.local
+.claude/settings.local.json
+.vite
+.env
+.env.*
+!.env.example
+supabase/.temp
+supabase/.branches
+test-results
+playwright-report
+__pycache__/
+# Downloaded sound sources and the audio built from them (see app/scripts/sounds-fetch.mjs). Licences and nothing else are tracked.
+app/.sounds-cache/
+app/public/sounds/*
+!app/public/sounds/LICENSES.md
+!app/public/sounds/manifest.json
+
+# Kept on the owner's machine only (research, planning, agent files)
+replica/
+.agents/
+.claude/

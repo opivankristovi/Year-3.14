@@ -1,0 +1,106 @@
+@import "tailwindcss";
+@import "./tokens.css";
+@import "./tailwind.css";
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+  body {
+    background: var(--kt-color-bg);
+    color: var(--kt-color-text);
+    font-family: var(--kt-font-sans);
+    font-size: var(--kt-text-base);
+    line-height: 24px;
+    -webkit-font-smoothing: antialiased;
+  }
+  * {
+    border-color: var(--kt-color-border);
+  }
+}
+
+@keyframes kt-shimmer {
+  0% { opacity: 0.55; }
+  50% { opacity: 1; }
+  100% { opacity: 0.55; }
+}
+@keyframes kt-spin {
+  to { transform: rotate(360deg); }
+}
+@keyframes kt-eq {
+  0%, 100% { transform: scaleY(0.3); }
+  50% { transform: scaleY(1); }
+}
+@keyframes kt-pulse {
+  0% { transform: scale(1); opacity: 1; }
+  100% { transform: scale(1.35); opacity: 0.35; }
+}
+@keyframes kt-toast-in {
+  from { opacity: 0; transform: translateX(24px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes kt-pop {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+@keyframes kt-shake {
+  0% { transform: translateX(0); opacity: 1; }
+  12% { transform: translateX(-4px); }
+  25% { transform: translateX(4px); }
+  37% { transform: translateX(-4px); }
+  50% { transform: translateX(4px); opacity: 1; }
+  62% { transform: translateX(0); }
+  100% { transform: translateX(0); opacity: 0; }
+}
+@keyframes kt-fade-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+/* 550 ms: appear 100 ms (18.2%), hold 250 ms, fade 200 ms (from 63.6%). */
+@keyframes kt-judge {
+  0% { opacity: 0; transform: scale(0.8); }
+  18.2% { opacity: 1; transform: scale(1); }
+  63.6% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(1); }
+}
+@keyframes kt-judge-fade {
+  0% { opacity: 0; }
+  18.2% { opacity: 1; }
+  63.6% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes kt-glow-once {
+  0% { box-shadow: var(--kt-shadow-glow); }
+  60% { box-shadow: var(--kt-shadow-glow); }
+  100% { box-shadow: var(--kt-shadow-card); }
+}
+@keyframes kt-fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.kt-shimmer { animation: kt-shimmer 1.4s ease-in-out infinite; }
+.kt-spin { animation: kt-spin 800ms linear infinite; }
+.kt-eq { animation: kt-eq 700ms ease-in-out infinite; transform-origin: bottom; }
+.kt-pulse { animation: kt-pulse 700ms ease-out infinite alternate; }
+.kt-toast-in { animation: kt-toast-in var(--kt-motion-base) var(--kt-motion-ease); }
+.kt-pop { animation: kt-pop 120ms var(--kt-motion-pop); }
+.kt-shake { animation: kt-shake 600ms linear forwards; }
+.kt-glow-once { animation: kt-glow-once 1800ms var(--kt-motion-ease) forwards; }
+.kt-judge { animation: kt-judge 550ms var(--kt-motion-pop) both; }
+.kt-fade-in { animation: kt-fade-in var(--kt-motion-base) var(--kt-motion-ease); }
+
+@media (prefers-reduced-motion: reduce) {
+  .kt-shimmer { animation: none; }
+  .kt-pop, .kt-glow-once { animation: none; }
+  .kt-shake { animation: kt-fade-out 600ms linear forwards; }
+  .kt-judge { animation: kt-judge-fade 550ms linear both; }
+  .kt-spin { animation: kt-fade-in 1s ease-in-out infinite alternate; }
+  .kt-eq { animation: none; transform: scaleY(0.7); }
+  .kt-pulse { animation: kt-fade-in 700ms ease-in-out infinite alternate; }
+  .kt-toast-in { animation: kt-fade-in var(--kt-motion-base) linear; }
+  * { scroll-behavior: auto !important; }
+}

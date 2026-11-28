@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-scan-midi-folder"
+description = "Enables the scan_midi_folder command without any pre-configured scope."
+commands.allow = ["scan_midi_folder"]
+
+[[permission]]
+identifier = "deny-scan-midi-folder"
+description = "Denies the scan_midi_folder command without any pre-configured scope."
+commands.deny = ["scan_midi_folder"]

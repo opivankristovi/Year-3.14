@@ -1,0 +1,86 @@
+name: Release
+
+# Push a tag like v0.1.0 to build the Windows installer and the free songs and attach them to a GitHub release.
+# The release is created as a DRAFT: open it on the Releases page, read the notes, then publish it. The app downloads its
+# free song packs from the *latest published* release, so the packs only work once a release is published (and the repo is public).
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: app/src-tauri
+
+      - name: The tag must match the app version
+        shell: bash
+        run: |
+          app_version=$(node -p "require('./app/src-tauri/tauri.conf.json').version")
+          if [ "${GITHUB_REF_NAME}" != "v${app_version}" ]; then
+            echo "Tag ${GITHUB_REF_NAME} does not match version ${app_version} in app/src-tauri/tauri.conf.json" >&2
+            exit 1
+          fi
+
+      - run: npm --prefix app ci
+
+      - name: Unit tests
+        run: npm --prefix app test
+
+      - name: Songs folder matches the song data
+        run: npm --prefix app run songs:check
+
+      # Only the grand piano is bundled; the General MIDI set is an optional download inside the app.
+      - name: Fetch the piano samples
+        run: npm --prefix app run sounds:fetch -- --only=piano
+
+      # TODO(signing): the installers are unsigned, so Windows SmartScreen warns. To sign them:
+      #   1. Buy a code-signing certificate (or set up Azure Trusted Signing).
+      #   2. Add repository secrets WINDOWS_CERTIFICATE (base64 of the .pfx), WINDOWS_CERTIFICATE_PASSWORD, and for in-app
+      #      updates TAURI_SIGNING_PRIVATE_KEY and TAURI_SIGNING_PRIVATE_KEY_PASSWORD.
+      #   3. Set bundle.windows.certificateThumbprint (or signCommand) in app/src-tauri/tauri.conf.json, import the certificate
+      #      in a step before the build, and uncomment the env block below.
+      - name: Build the Windows installers (NSIS and MSI, unsigned)
+        run: npm --prefix app run tauri:build
+        # env:
+        #   TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+        #   TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+
+      - name: Collect the songs (one .mid per song, plus the zip)
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path release-assets | Out-Null
+          # Flat <slug>.mid files: these are the names the app downloads for its song packs.
+          npm --prefix app run songs:export -- --release (Resolve-Path release-assets).Path
+          Compress-Archive -Path songs\* -DestinationPath release-assets\year-3.14-songs.zip -Force
+          Copy-Item app\src-tauri\target\release\bundle\nsis\*.exe release-assets\
+          Copy-Item app\src-tauri\target\release\bundle\msi\*.msi release-assets\
+          Get-ChildItem release-assets | Select-Object Name, Length
+
+      - name: Release notes from the template
+        shell: pwsh
+        run: |
+          (Get-Content .github\release-notes.md -Raw).Replace('{{TAG}}', $env:GITHUB_REF_NAME) | Set-Content -Path release-body.md -NoNewline
+
+      - uses: softprops/action-gh-release@v2
+        with:
+          draft: true
+          body_path: release-body.md
+          generate_release_notes: true
+          fail_on_unmatched_files: true
+          files: release-assets/*

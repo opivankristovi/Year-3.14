@@ -1,0 +1,131 @@
+{
+  "note": "Written by npm --prefix app run songs:export. \"file\" is the path inside songs/, \"asset\" is the name of the same file as a GitHub release asset.",
+  "songs": [
+    {
+      "id": "ks-twinkle",
+      "title": "Twinkle Twinkle Little Star",
+      "composer": "Traditional",
+      "years": "traditional",
+      "pack": "warmups",
+      "file": "warm-ups/Traditional - Twinkle Twinkle Little Star.mid",
+      "asset": "twinkle-twinkle-little-star.mid"
+    },
+    {
+      "id": "ks-mary",
+      "title": "Mary Had a Little Lamb",
+      "composer": "Traditional",
+      "years": "traditional",
+      "pack": "warmups",
+      "file": "warm-ups/Traditional - Mary Had a Little Lamb.mid",
+      "asset": "mary-had-a-little-lamb.mid"
+    },
+    {
+      "id": "ks-ode",
+      "title": "Ode to Joy",
+      "composer": "Ludwig van Beethoven",
+      "years": "1770-1827",
+      "pack": "warmups",
+      "file": "warm-ups/Ludwig van Beethoven - Ode to Joy.mid",
+      "asset": "ode-to-joy.mid"
+    },
+    {
+      "id": "store-scarborough",
+      "title": "Scarborough Fair",
+      "composer": "Traditional",
+      "years": "traditional",
+      "pack": "warmups",
+      "file": "warm-ups/Traditional - Scarborough Fair.mid",
+      "asset": "scarborough-fair.mid"
+    },
+    {
+      "id": "ks-minuet",
+      "title": "Minuet in G",
+      "composer": "Christian Petzold",
+      "years": "1677-1733",
+      "pack": "classics",
+      "file": "classics/Christian Petzold - Minuet in G.mid",
+      "asset": "minuet-in-g.mid"
+    },
+    {
+      "id": "ks-furelise",
+      "title": "Für Elise (opening)",
+      "composer": "Ludwig van Beethoven",
+      "years": "1770-1827",
+      "pack": "classics",
+      "file": "classics/Ludwig van Beethoven - Fur Elise (opening).mid",
+      "asset": "fur-elise-opening.mid"
+    },
+    {
+      "id": "ks-greensleeves",
+      "title": "Greensleeves",
+      "composer": "Traditional",
+      "years": "traditional",
+      "pack": "classics",
+      "file": "classics/Traditional - Greensleeves.mid",
+      "asset": "greensleeves.mid"
+    },
+    {
+      "id": "store-prelude-c",
+      "title": "Prelude in C Major (BWV 846)",
+      "composer": "Johann Sebastian Bach",
+      "years": "1685-1750",
+      "pack": "classics",
+      "file": "classics/Johann Sebastian Bach - Prelude in C Major (BWV 846).mid",
+      "asset": "prelude-in-c-major-bwv-846.mid"
+    },
+    {
+      "id": "store-moonlight",
+      "title": "Moonlight Sonata (Op. 27 No. 2)",
+      "composer": "Ludwig van Beethoven",
+      "years": "1770-1827",
+      "pack": "classics",
+      "file": "classics/Ludwig van Beethoven - Moonlight Sonata (Op. 27 No. 2).mid",
+      "asset": "moonlight-sonata-op-27-no-2.mid"
+    },
+    {
+      "id": "store-clair",
+      "title": "Clair de Lune (Opening)",
+      "composer": "Claude Debussy",
+      "years": "1862-1918",
+      "pack": "classics",
+      "file": "classics/Claude Debussy - Clair de Lune (Opening).mid",
+      "asset": "clair-de-lune-opening.mid"
+    },
+    {
+      "id": "ks-gymnopedie",
+      "title": "Gymnopédie No. 1 (opening)",
+      "composer": "Erik Satie",
+      "years": "1866-1925",
+      "pack": "classics",
+      "file": "classics/Erik Satie - Gymnopedie No. 1 (opening).mid",
+      "asset": "gymnopedie-no-1-opening.mid"
+    },
+    {
+      "id": "store-turkish-march",
+      "title": "Rondo Alla Turca (Theme)",
+      "composer": "Wolfgang Amadeus Mozart",
+      "years": "1756-1791",
+      "pack": "arcade",
+      "file": "arcade-ready/Wolfgang Amadeus Mozart - Rondo Alla Turca (Theme).mid",
+      "asset": "rondo-alla-turca-theme.mid"
+    },
+    {
+      "id": "store-korobeiniki",
+      "title": "Korobeiniki (Folk Dance)",
+      "composer": "Traditional",
+      "years": "traditional",
+      "pack": "arcade",
+      "file": "arcade-ready/Traditional - Korobeiniki (Folk Dance).mid",
+      "asset": "korobeiniki-folk-dance.mid"
+    },
+    {
+      "id": "ks-canon",
+      "title": "Canon in D (simplified)",
+      "composer": "Johann Pachelbel",
+      "years": "1653-1706",
+      "pack": "arcade",
+      "file": "arcade-ready/Johann Pachelbel - Canon in D (simplified).mid",
+      "asset": "canon-in-d-simplified.mid"
+    }
+  ]
+}

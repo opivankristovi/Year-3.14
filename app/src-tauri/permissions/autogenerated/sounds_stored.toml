@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-sounds-stored"
+description = "Enables the sounds_stored command without any pre-configured scope."
+commands.allow = ["sounds_stored"]
+
+[[permission]]
+identifier = "deny-sounds-stored"
+description = "Denies the sounds_stored command without any pre-configured scope."
+commands.deny = ["sounds_stored"]
