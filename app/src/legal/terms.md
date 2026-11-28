@@ -2,9 +2,9 @@
 
 # Terms of Use
 
-Effective date: {{EFFECTIVE_DATE}}
+Effective date: 1 December 2026
 
-These terms are an agreement between you and {{LEGAL_NAME}} ("we", "us"), based in {{COUNTRY}}, about your use of Year-3.14 (the app, the browser version and our online services). By using Year-3.14 you agree to them. If you do not agree, please do not use it. Questions: {{CONTACT_EMAIL}}.
+These terms are an agreement between you and Opivankristovi ("we", "us"), based in Belgium, about your use of Year-3.14 (the app, the browser version and our online services). By using Year-3.14 you agree to them. If you do not agree, please do not use it. Questions: 3Dhobbystore@gmail.com.
 
 ## 1. Year-3.14 is free
 
@@ -48,7 +48,7 @@ Year-3.14 lets you import your own music files, such as MIDI and MusicXML.
 
 ## 7. Copyright complaints
 
-If you believe something in Year-3.14 infringes your copyright, email {{CONTACT_EMAIL}} with: what the work is, where you saw the problem, your contact details, a statement that you act in good faith and that your information is accurate, and a statement that you are the owner or authorised to act for the owner. We will look into it and remove content where appropriate. Users who repeatedly infringe may lose their accounts.
+If you believe something in Year-3.14 infringes your copyright, email 3Dhobbystore@gmail.com with: what the work is, where you saw the problem, your contact details, a statement that you act in good faith and that your information is accurate, and a statement that you are the owner or authorised to act for the owner. We will look into it and remove content where appropriate. Users who repeatedly infringe may lose their accounts.
 
 ## 8. Availability and changes
 
@@ -72,7 +72,7 @@ We may update these terms. If a change matters, we will update the effective dat
 
 ## 13. Governing law
 
-These terms are governed by the laws of {{COUNTRY}}, and the courts of {{COUNTRY}} can decide disputes. If you are a consumer, you also keep the protection of the mandatory consumer laws of the place where you live and may bring a case in your local courts.
+These terms are governed by the laws of Belgium, and the courts of Belgium can decide disputes. If you are a consumer, you also keep the protection of the mandatory consumer laws of the place where you live and may bring a case in your local courts.
 
 ## 14. Privacy
 
@@ -80,6 +80,6 @@ How we handle your data is explained in our [Privacy Policy](#/privacy).
 
 ## 15. Contact
 
-{{LEGAL_NAME}}, {{COUNTRY}}
+Opivankristovi, Belgium
 
-Email: {{CONTACT_EMAIL}}
+Email: 3Dhobbystore@gmail.com

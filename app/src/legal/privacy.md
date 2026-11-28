@@ -1,8 +1,8 @@
 # Privacy Policy
 
-Effective date: {{EFFECTIVE_DATE}}
+Effective date: 1 December 2026
 
-Year-3.14 is a piano rhythm game that works with your own MIDI keyboard. It is run by {{LEGAL_NAME}} ("we", "us"), based in {{COUNTRY}}. You can reach us at {{CONTACT_EMAIL}}.
+Year-3.14 is a piano rhythm game that works with your own MIDI keyboard. It is run by Opivankristovi ("we", "us"), based in Belgium. You can reach us at 3Dhobbystore@gmail.com.
 
 The short version: the game runs on your device, your music files never leave it, an account is optional, and we use no ads, no analytics and no cookies.
 
@@ -99,6 +99,6 @@ If we change this policy in a way that matters, we will update the effective dat
 
 ## 12. Contact
 
-{{LEGAL_NAME}}, {{COUNTRY}}
+Opivankristovi, Belgium
 
-Email: {{CONTACT_EMAIL}}
+Email: 3Dhobbystore@gmail.com
